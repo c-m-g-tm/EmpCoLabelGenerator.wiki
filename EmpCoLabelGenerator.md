@@ -47,6 +47,8 @@ Weitere Beispiele und Anleitungen zur Erstellung und Gestaltung des Gewährleist
 <br>
 <img width="1076" height="1136" alt="eu-garan-label-X_Pro_2026-5j" src="https://github.com/user-attachments/assets/08a44f98-c79c-4a5d-8e51-2b57904296ab" />
 <br>
+<img width="370" height="58" alt="eu-garan-label-FRITZ!Box_4050-5j-nested" src="https://github.com/user-attachments/assets/cf15d64f-fcb0-4e97-b892-b32f9de41a1d" />
+<br>
  Das EU-GARAN-Label stellt eine gewerbliche Haltbarkeitsgarantie dar, deren Gültigkeitsdauer in Jahren angegeben ist. Diese gewerbliche Garantie wird von Ihnen als Hersteller freiwillig angeboten und muss:
 
     den Verbraucherinnen und Verbrauchern ohne zusätzliche Kosten gewährt werden
